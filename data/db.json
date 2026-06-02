@@ -1,0 +1,121 @@
+{
+  "products": [
+    {
+      "id": "aerobook",
+      "name": "AeroBook Pro 16",
+      "price": 1899.99,
+      "category": "laptop",
+      "specs": "Apple M3 Pro / 16GB Unified RAM / 512GB High-Speed SSD",
+      "img": "/assets/hero_laptop.png"
+    },
+    {
+      "id": "neurobuds",
+      "name": "NeuroBuds Active",
+      "price": 199.99,
+      "category": "gadget",
+      "specs": "Bio-sensing / Active Hybrid ANC / 48hr Battery Case / Waterproof",
+      "img": "/assets/neurobuds.png"
+    },
+    {
+      "id": "zenith",
+      "name": "Zenith Carbon Book",
+      "price": 1599.99,
+      "category": "laptop",
+      "specs": "Intel Core Ultra 7 / 32GB RAM / 1TB Gen5 SSD / OLED touchscreen",
+      "img": "/assets/hero_laptop.png"
+    },
+    {
+      "id": "auraring",
+      "name": "AuraRing Elite",
+      "price": 299.99,
+      "category": "gadget",
+      "specs": "Titanium Core / Continuous HR / Sleep Score / Contactless Pay",
+      "img": "/assets/neurobuds.png"
+    }
+  ],
+  "tickets": {
+    "PF-8921": {
+      "status": "Quality Testing",
+      "step": 3,
+      "logs": [
+        {
+          "time": "Today, 10:45 AM",
+          "text": "Diagnostic analysis check initiated on logic board under microscope."
+        },
+        {
+          "time": "Yesterday, 02:15 PM",
+          "text": "Device checked-in into physical laboratory inventory."
+        }
+      ]
+    },
+    "PF-4052": {
+      "status": "Active Repair",
+      "step": 2,
+      "logs": [
+        {
+          "time": "Today, 09:30 AM",
+          "text": "Micro-soldering active. Swapping out corroded capacitor C7021."
+        },
+        {
+          "time": "Yesterday, 04:00 PM",
+          "text": "Diagnostic validation complete. Identified trace-level corrosion."
+        },
+        {
+          "time": "Yesterday, 11:15 AM",
+          "text": "Device checked-in into physical laboratory inventory."
+        }
+      ]
+    },
+    "PF-1194": {
+      "status": "Ready for Pickup",
+      "step": 4,
+      "logs": [
+        {
+          "time": "2 Days Ago, 03:00 PM",
+          "text": "Quality Assurance checklist completed. Fully certified."
+        },
+        {
+          "time": "3 Days Ago, 01:45 PM",
+          "text": "Board cleaning & thermal paste application completed."
+        },
+        {
+          "time": "3 Days Ago, 09:00 AM",
+          "text": "Soldering complete. Board diagnostics pass standard tests."
+        }
+      ]
+    }
+  },
+  "orders": [
+    {
+      "items": [
+        {
+          "id": "aerobook",
+          "name": "AeroBook Pro 16",
+          "price": 1899.99,
+          "img": "/assets/hero_laptop.png",
+          "qty": 1
+        }
+      ],
+      "subtotal": 1899.99,
+      "tax": 161.49915000000001,
+      "total": 2061.48915,
+      "id": "ORD-8512",
+      "date": "2026-05-24T12:12:42.050Z",
+      "status": "Pending"
+    }
+  ],
+  "users": [
+    {
+      "id": "u-admin1",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "u-7612",
+      "username": "nilovecse05@gmail.com",
+      "password": "Secret@4321",
+      "role": "client"
+    }
+  ]
+}
